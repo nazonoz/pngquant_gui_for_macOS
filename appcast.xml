@@ -1,31 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <channel>
-    <title>PNGCompressor Updates</title>
-    <link>https://github.com/nazonoz/pngquant_gui_for_macOS/releases/latest</link>
-    <description>Latest updates for PNGCompressor</description>
-    <language>ko</language>
-    <!--
-      0.1.6 배포 준비 중. 정식 릴리스의 서명과 파일 크기를 포함한 피드는
-      GitHub Actions의 generate_appcast가 생성합니다. 이 초안을 직접 활성화하지 마세요.
-    <item>
-      <title>PNGCompressor 0.1.6</title>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-      <description>일괄 변환과 진행률 표시, 원본 비교, 압축 프리셋, 설정 자동 저장을 추가하고 원본 보존 및 업데이트 처리를 개선했습니다.</description>
-    </item>
-    -->
-    <item>
-      <title>Version 0.1.4</title>
-      <sparkle:releaseNotesLink>https://github.com/nazonoz/pngquant_gui_for_macOS/releases/tag/0.1.4</sparkle:releaseNotesLink>
-      <pubDate>Wed, 19 Feb 2025 13:00:00 +0900</pubDate>
-      <enclosure url="https://github.com/nazonoz/pngquant_gui_for_macOS/releases/download/0.1.4/PNGCompressor-0.1.4.dmg"
-                 sparkle:version="014"
-                 sparkle:shortVersionString="0.1.4"
-                 type="application/octet-stream"
-                sparkle:edSignature="MLHWK+wQCeZuwSVX+Ak6248uv2H/o5qRrX5zRQMAruQD7pTPL967A48cxCX5trWQMoU+i7bUVAJhSPi9G8N3Aw==" length="3089069"
-        />
-    </item>
-  </channel>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PNGCompressor</title>
+        <item>
+            <title>0.1.6</title>
+            <pubDate>Tue, 22 Dec 2026 05:14:45 +0000</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/nazonoz/pngquant_gui_for_macOS/releases/download/0.1.6/PNGCompressor-0.1.6.dmg" length="2349722" type="application/octet-stream" sparkle:edSignature="NesL9oV+2J2d5KioSjQs1qPceVi5pgvPNC6Po2q81Iob+wVhajZ4XTVo/BrI2TpZK+leZiczhQ8Nc3OUOP6LCQ=="/>
+        </item>
+    </channel>
 </rss>
