@@ -5,11 +5,22 @@
     <link>https://github.com/nazonoz/pngquant_gui_for_macOS/releases/latest</link>
     <description>Latest updates for PNGCompressor</description>
     <language>ko</language>
+    <!--
+      0.1.6 배포 준비 중. 정식 릴리스의 서명과 파일 크기를 포함한 피드는
+      GitHub Actions의 generate_appcast가 생성합니다. 이 초안을 직접 활성화하지 마세요.
+    <item>
+      <title>PNGCompressor 0.1.6</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+      <description>일괄 변환과 진행률 표시, 원본 비교, 압축 프리셋, 설정 자동 저장을 추가하고 원본 보존 및 업데이트 처리를 개선했습니다.</description>
+    </item>
+    -->
     <item>
       <title>Version 0.1.4</title>
       <sparkle:releaseNotesLink>https://github.com/nazonoz/pngquant_gui_for_macOS/releases/tag/0.1.4</sparkle:releaseNotesLink>
-      <pubDate>Mon, 19 Feb 2025 13:00:00 +0900</pubDate>
-      <enclosure url="https://github.com/nazonoz/pngquant_gui_for_macOS/releases/download/0.1.5/PNGCompressor-0.1.4.dmg"
+      <pubDate>Wed, 19 Feb 2025 13:00:00 +0900</pubDate>
+      <enclosure url="https://github.com/nazonoz/pngquant_gui_for_macOS/releases/download/0.1.4/PNGCompressor-0.1.4.dmg"
                  sparkle:version="014"
                  sparkle:shortVersionString="0.1.4"
                  type="application/octet-stream"
