@@ -28,7 +28,7 @@ struct SingleConversionView: View {
     @State private var zoom = 1.0
     @State private var offset = CGSize.zero
     @GestureState private var pan = CGSize.zero
-    @GestureState private var magnification = 1.0
+    @GestureState private var magnification: CGFloat = 1.0
     @GestureState private var holdingOriginal = false
     @State private var originalPinned = false
 
@@ -62,11 +62,9 @@ struct SingleConversionView: View {
                 offset.width += value.translation.width
                 offset.height += value.translation.height
             })
-            .simultaneousGesture(MagnifyGesture().updating($magnification) { value, state, _ in
-                state = value.magnification
-            }.onEnded { value in
-                zoom = min(12, max(0.1, zoom * value.magnification))
-            })
+            .previewMagnification($magnification) { scale in
+                zoom = min(12, max(0.1, zoom * scale))
+            }
             .overlay(alignment: .topLeading) {
                 Text(comparing || compressed == nil ? "원본" : "압축본")
                     .font(.caption.bold())
